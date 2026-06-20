@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services page</title>
+  <style>
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: off-white;
+    color: dark charcoal gray;
+}
+      .navbar{
+        list-style-type: none;
+        margin:0;
+        padding:0;
+        background-color: gray;
+        overflow:hidden;
+        text-align:center;
+      }
+      .navbar li{
+        display: inline-block;
+      }
+      .navbar li a{
+        display:block;
+        color:white;
+        text-align:center;
+        padding: 20px 20px;
+        text-decoration:none;
+        transition: background-color 0.4s ease;
+      }
+      .navbar li:hover{
+        background color: blue;
+      }
+      .navbar li:active{
+        background color: yellow;
+        text-decoration: underline;
+      }
+.service-image {
+    width: 100%; /* Image fills the width of its box */
+    height: 220px; /* Fixed height for uniform appearance */
+    object-fit: cover; /* Crops the image to fill the fixed height without distortion */
+    border-radius: 4px;
+    margin-bottom: 10px;
+}    
+.heading{
+  background-color: #333;/*dark charcoal gray*/
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.service-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Adds depth */
+    flex: 1; /* Makes each box grow equally to share the horizontal space */
+    text-align: center;
+    border-top: 5px solid #004a80; /* Blue accent line */
+}
+
+.service-box h3 {
+    color: #004a80;
+    margin-top: 15px;
+    font-size: 1.2em;
+}
+
+.service-box p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.service-container {
+    display: flex; /* Key to horizontal alignment */
+    justify-content: space-between; /* Space them out evenly */
+    align-items: stretch; /* Ensures all boxes have the same height */
+    max-width: 1200px;
+    margin: 40px auto; /* Center the container and add vertical space */
+    padding: 0 20px;
+    gap: 20px; /* Space between the service boxes */
+}
+</style>
+  </head>
+  <body>
+<section >
+    <nav>
+      <ul class="navbar">
+        <li><a target="_blank" href="home.html">HOME</a></li>
+        <li><a target="_blank" href="about.html">ABOUT US</a></li>
+         <li><a target="_blank" href="services.html">SERVICES</a></li>
+        <li><a target="_blank" href="contact.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+</section>
+<section class="heading">
+ <h1>Our Core Accessibility Services</h1>
+        <p>Providing essential tools and training to enhance digital and physical independence.</p>
+</section>
+ <main class="service-container">
+
+        <section class="service-box">
+            <img src="serv1.webp" alt="A person using screen reader software on a desktop computer with large text." class="service-image">
+            <h3>Assistive Tech Consultation</h3>
+            <p>We offer personalized guidance on setting up and utilizing screen readers, magnification tools, and voice command interfaces adapted to your specific needs.</p>
+        </section>
+
+        <section class="service-box">
+            <img src="service2.jpg" alt="An instructor guiding a visually impaired person using a long cane on a city street." class="service-image">
+            <h3>Mobility & Training</h3>
+            <p>Learn safe and independent travel techniques within various environments, including public transport use and advanced cane skills, taught by certified specialists.</p>
+        </section>
+
+        <section class="service-box">
+            <img src="service3.jpg" alt="A variety of high-contrast display devices and handheld magnifiers on a desk." class="service-image">
+            <h3>Low Vision Devices</h3>
+            <p>Access and training for specialized low vision aids, including electronic video magnifiers and high-contrast display solutions to maximize residual vision for daily tasks.</p>
+        </section>
+        
+    </main>
+</body>
+</html>
+
+
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact us</title>
+ <style>
+.navbar{        
+list-style-type: none;        
+margin:0;        
+padding:0;        
+background-color: gray;        
+overflow:hidden;        
+text-align:center;
+}      
+.navbar li{        
+display: inline-block;      
+}      
+.navbar li a{        
+display:block;
+color:white;
+text-align:center;
+padding: 20px 20px;
+text-decoration:none;
+transition: background-color 0.4s ease;
+}
+.navbar li:hover{
+background color: blue;
+}
+.navbar li:active{
+background color: yellow;
+text-decoration: underline;
+}
+.heading{
+ background-image:url('contactimg.webp');
+ color: white;
+ padding: 40px 20px;
+ text-align: center;
+}
+.mainc{
+display:flex;
+justify-content:space-between;
+align-items:stretch;
+max-width:1000px;
+margin:40px auto;
+padding:0 20px;
+gap:20px;
+}
+.contact-box{
+background-color: white;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Adds depth */
+flex: 1; /* Makes each box grow equally to share the horizontal space */
+text-align: center;
+border-top: 5px solid #004a80; /* Blue accent line */
+}
+.contact-box h3 {
+color: #004a80;
+margin-top: 15px;
+font-size: 1.2em;
+}
+.contact-box p {
+font-size: 0.95em;
+color: #555;
+}
+.cnt-image{  
+width: 100%; 
+height: 220px; 
+object-fit: cover; /* Crops the image to fill the fixed height without distortion */
+border-radius: 4px;
+margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+<section >
+<nav>
+<ul class="navbar">
+<li><a target="_blank" href="home.html">HOME</a></li>
+ <li><a target="_blank" href="about.html">ABOUT US</a></li>
+ <li><a target="_blank" href="services.html">SERVICES</a></li>
+ <li><a target="_blank" href="contact.html">CONTACT US</a></li>
+ </ul>
+ </nav>
+</section>
+<section class="heading">
+<h1>CONTACT US</h1>
+<p>For more details or to get anwers to your queries, Contact us:</p>
+</section>
+<main class="mainc">
+<section class="contact-box">
+<img src="numberr.avif" alt="CALL US" class="cnt-image">
+ <h3>Call us.</h3>
+ <p>+919988854678, +919876543214)</p>
+</section>
+<section class="contact-box">
+<img src="insta.jpeg" alt="INSTAGRAM" class="cnt-image">
+ <h3>Instagram page</h3>
+<p><a href="https://www.instagram.com/kaur__manpreet31?igsh=NHprZG9uZzNkMnVo">Visit our social profile.</a></p>
+ </section>
+<section class="contact-box">
+ <img src="email.jpeg" alt="Email contact" " class="cnt-image">
+<h3 >E-mail us</h3>
+ <p><a href="mailto:manpreetk3104@gmail.com">Email us your queries</a></p>
+</section>
+ </main>
+</body>
+</html>
+
